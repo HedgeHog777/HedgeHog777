@@ -136,7 +136,7 @@ A C++ project exploring desktop application development.
 src="https://github-stats-extended.vercel.app/api?username=HedgeHog777&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
 
 <img height="165"
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=HedgeHog777&layout=compact&theme=github_dark&hide_border=true" />
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=HedgeHog777&layout=compact&theme=github_dark&hide_border=true&size_weight=0.5&count_weight=0.5" />
 
 </div>
 
