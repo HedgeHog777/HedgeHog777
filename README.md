@@ -1,5 +1,10 @@
-
 <div align="center">
+
+<img src="assets/cyberpunk-lab.png"
+     width="100%"
+     alt="Cyberpunk Engineering Laboratory">
+
+<br>
 
 # 🦔 Mr_HedgeHog_UA
 
